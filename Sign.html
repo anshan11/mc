@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+    <link rel="stylesheet" href="Sign.css">
+</head>
+<body>
+    <div class="signup-box">
+        <h1>Sign Up</h1>
+        <form>
+            <!-- Username Field -->
+            <div class="input-box">
+                <input type="text" placeholder="Username" required>
+            </div>
+
+            <!-- Email Field -->
+            <div class="input-box">
+                <input type="email" placeholder="Email" required>
+            </div>
+
+            <!-- Password Field -->
+            <div class="input-box password-box">
+                <input type="password" id="password" placeholder="Password" required>
+                <span class="toggle-password" onclick="togglePassword('password')">👁</span>
+            </div>
+
+            <!-- Confirm Password Field -->
+            <div class="input-box password-box">
+                <input type="password" id="confirm-password" placeholder="Confirm Password" required>
+                <span class="toggle-password" onclick="togglePassword('confirm-password')">👁</span>
+            </div>
+
+            <!-- Sign Up Button -->
+            <button type="submit">Sign Up</button>
+
+            <!-- Login Link -->
+            <p class="login-link">Already have an account? <a href="login.html">Login</a></p>
+        </form>
+    </div>
+
+    <script>
+        function togglePassword(id) {
+            const field = document.getElementById(id);
+            field.type = field.type === 'password' ? 'text' : 'password';
+        }
+    </script>
+</body>
+</html>
